@@ -1,0 +1,8 @@
+{
+	"mcpServers": {
+		"OpenArt MCP": {
+			"url": "https://mcp.openart.ai/mcp",
+			"type": "http"
+		}
+	}
+}

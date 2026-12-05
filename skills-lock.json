@@ -1,0 +1,82 @@
+{
+  "skills": {
+    "ad-remake": {
+      "commit": "c35d128b5c8e3f5920fdb274c392bf203f4660b4",
+      "computedHash": "33096b3c516ffd762861a9a5c93bd5a6e2e82e28b9e2e7bbfa587d3cf15cb02a",
+      "skillPath": "skills/ad-remake/SKILL.md",
+      "source": "OpenArt-AI/skills",
+      "sourceType": "github"
+    },
+    "ad-variation": {
+      "commit": "c35d128b5c8e3f5920fdb274c392bf203f4660b4",
+      "computedHash": "4fc14a75f2b80ffcfaaae137d7778d40851e2a0fe71b91b1cd9144f4a67196db",
+      "skillPath": "skills/ad-variation/SKILL.md",
+      "source": "OpenArt-AI/skills",
+      "sourceType": "github"
+    },
+    "hook-variants": {
+      "commit": "c35d128b5c8e3f5920fdb274c392bf203f4660b4",
+      "computedHash": "cd378800957f44448bfee40cf07b54cec3aa10972d3a78a68f4e16217a8557e7",
+      "skillPath": "skills/hook-variants/SKILL.md",
+      "source": "OpenArt-AI/skills",
+      "sourceType": "github"
+    },
+    "performance-ads": {
+      "commit": "c35d128b5c8e3f5920fdb274c392bf203f4660b4",
+      "computedHash": "1585433fabcfa78824b61eb8f7961e45401769f8c08c6c768728a965b7d90918",
+      "skillPath": "skills/performance-ads/SKILL.md",
+      "source": "OpenArt-AI/skills",
+      "sourceType": "github"
+    },
+    "pgc": {
+      "commit": "c35d128b5c8e3f5920fdb274c392bf203f4660b4",
+      "computedHash": "4e2446e6925274ef643ef67aab3f349380941936281394499ff797d1909c80c1",
+      "skillPath": "skills/pgc/SKILL.md",
+      "source": "OpenArt-AI/skills",
+      "sourceType": "github"
+    },
+    "product-listing-video": {
+      "commit": "c35d128b5c8e3f5920fdb274c392bf203f4660b4",
+      "computedHash": "98689b8ab512ff6cb05c384dc927f7f23955e9c65175d4aab29f124d140e9ff1",
+      "skillPath": "skills/product-listing-video/SKILL.md",
+      "source": "OpenArt-AI/skills",
+      "sourceType": "github"
+    },
+    "shot-plan": {
+      "commit": "c35d128b5c8e3f5920fdb274c392bf203f4660b4",
+      "computedHash": "77a38d6c010b6a5145dea11e38c8cc7edd39c6dd0defac84177fb8d9fc237e40",
+      "skillPath": "skills/shot-plan/SKILL.md",
+      "source": "OpenArt-AI/skills",
+      "sourceType": "github"
+    },
+    "talking-head": {
+      "commit": "c35d128b5c8e3f5920fdb274c392bf203f4660b4",
+      "computedHash": "c2c20b175894b021d99f82ea4cd7748da7a3622a576890ae382344ad391c8f77",
+      "skillPath": "skills/talking-head/SKILL.md",
+      "source": "OpenArt-AI/skills",
+      "sourceType": "github"
+    },
+    "tvc": {
+      "commit": "c35d128b5c8e3f5920fdb274c392bf203f4660b4",
+      "computedHash": "aa29b9f4b93c9c07f1d1f85ea92b132af73b14f9e344a36c1ebf32b1da5a934b",
+      "skillPath": "skills/tvc/SKILL.md",
+      "source": "OpenArt-AI/skills",
+      "sourceType": "github"
+    },
+    "ugc": {
+      "commit": "c35d128b5c8e3f5920fdb274c392bf203f4660b4",
+      "computedHash": "126893898a6105a70e836e9b70073921087db2f21dff8c68dd171de662b159dc",
+      "skillPath": "skills/ugc/SKILL.md",
+      "source": "OpenArt-AI/skills",
+      "sourceType": "github"
+    },
+    "video-resize": {
+      "commit": "c35d128b5c8e3f5920fdb274c392bf203f4660b4",
+      "computedHash": "fd4be860d95aff2dcab46016de05d3d10dcdf8425bcf0ef265c943c37ac62895",
+      "skillPath": "skills/video-resize/SKILL.md",
+      "source": "OpenArt-AI/skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
